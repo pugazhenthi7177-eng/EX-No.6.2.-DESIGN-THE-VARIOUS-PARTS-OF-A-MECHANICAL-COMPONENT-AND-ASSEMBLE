@@ -48,6 +48,30 @@ If the components do not fit properly into the slots, it can be moved into the s
 ![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
 
 ## OUTPUT:
+<img width="1407" height="717" alt="Screenshot 2026-12-03 012713" src="https://github.com/user-attachments/assets/d1072c07-4c4c-4f00-a8c6-5a81cb5989bb" />
+
+<img width="1383" height="796" alt="Screenshot 2026-12-03 012746" src="https://github.com/user-attachments/assets/075ce196-a250-4a15-a96c-bd6705516e42" />
+<img width="1397" height="687" alt="Screenshot 2026-12-03 012758" src="https://github.com/user-attachments/assets/43a6041d-3590-44f4-af4a-8c3f0b94499a" />
+<img width="1325" height="721" alt="Screenshot 2026-12-03 012808" src="https://github.com/user-attachments/assets/e75dbb82-2725-4ec3-81b1-90ac80d866d1" />
+
+
+<img width="1380" height="795" alt="Screenshot 2026-12-03 012829" src="https://github.com/user-attachments/assets/51184ef8-d514-4f9f-8899-52cff58013e1" />
+
+<img width="1431" height="828" alt="Screenshot 2026-12-03 012909" src="https://github.com/user-attachments/assets/e6e4bd87-8dcc-4eac-b481-9846e7f51d21" />
+
+<img width="1232" height="792" alt="Screenshot 2026-12-03 012932" src="https://github.com/user-attachments/assets/9a704434-4c81-4771-a99d-8b1740808ec5" />
+
+
+<img width="1345" height="697" alt="Screenshot 2026-12-03 012946" src="https://github.com/user-attachments/assets/b53c13b8-e885-4ab3-89ec-a2573fa9aec1" />
+
+<img width="1335" height="795" alt="Screenshot 2026-12-03 013002" src="https://github.com/user-attachments/assets/74892ddc-5a8e-44c9-bcc1-cc323eb5956d" />
+
+<img width="1296" height="830" alt="Screenshot 2026-12-03 013013" src="https://github.com/user-attachments/assets/afb2e75b-1ed9-4187-9058-a6736c8262ab" />
+
+<img width="1405" height="768" alt="Screenshot 2026-12-03 013021" src="https://github.com/user-attachments/assets/3ad5c918-64ee-4753-84b7-389e98a6adc3" />
+
+<img width="1098" height="765" alt="pugazh6 2" src="https://github.com/user-attachments/assets/60da55bc-8d52-44ff-9807-4f5bc626bf2c" />
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
